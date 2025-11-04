@@ -1,0 +1,6 @@
+edad,sexo,fiebre,dolor_cabeza,dolor_muscular,nauseas,vomito,dolor_abdominal,diarrea,tos,dificultad_respirar
+25,1,1,1,0,1,0,0,0,0,0
+30,0,1,1,1,0,1,1,0,0,0
+45,1,1,0,1,1,0,0,1,0,0
+22,0,1,1,1,1,1,0,0,0,0
+35,1,0,1,0,0,0,1,1,1,0

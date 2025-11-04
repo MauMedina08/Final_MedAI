@@ -1,0 +1,20 @@
+# Este proyecto utiliza Node.js y React
+# Para instalar las dependencias, ejecuta:
+# npm install
+
+# Dependencias principales del proyecto:
+# - React 19.2.0
+# - Vite 7.1.12 (build tool)
+# - Tailwind CSS 3.4.18 (styling)
+# - Lucide React 0.454.0 (iconos)
+# - Class Variance Authority (utilidades CSS)
+
+# Para desarrollo:
+# - TypeScript 5
+# - @vitejs/plugin-react 5.1.0
+# - PostCSS y Autoprefixer
+
+# Comandos disponibles:
+# npm run dev     - Servidor de desarrollo
+# npm run build   - Construir para producción
+# npm run preview - Vista previa de la build
